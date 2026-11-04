@@ -470,6 +470,8 @@ List keys:
 * [midi-matrix.lv2](https://git.open-music-kontrollers.ch/~hp/midi_matrix.lv2) - 3-in-1 plugin with GUI (MIDI channel filtering/rerouting/multiplication) `▒`
 * [MidiJoystick](https://github.com/osune/MidiJoystick) -  MidiJoystick is a MIDI client for the Jack Audio Connection Kit on Linux, which lets you use your joystick to emit MIDI commands 
 * [midimsg-lv2](https://packages.debian.org/sid/midimsg-lv2) - set of plugins to transform midi output `▒`
+* [nelody seq](https://github.com/ccne4mocc/nelody-seq) - Generative melodic MIDI sequencer plug-in (CLAP/VST3) with many algorithms,microtonal different tunings, randomization and MIDI Export.
+* [nrum seq](https://github.com/ccne4mocc/nrum-seq) - Generative drum MIDI sequencer plug-in (CLAP/VST3) with many algorithms across eight GM drum lanes, per-step editing, randomization and MIDI export
 * [qmidiarp](http://qmidiarp.sourceforge.net/) - MIDI arpeggiator for ALSA ([◼](https://packages.debian.org/sid/qmidiarp))
 * [QmidiCtl](http://qmidictl.sourceforge.net/qmidictl-index.html) - A MIDI Remote Controller via UDP/IP Multicast 
 * [qmidinet](http://qmidinet.sourceforge.net/) - MIDI Network Gateway via UDP/IP Multicast ([◼](https://packages.debian.org/sid/qmidinet))
