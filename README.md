@@ -239,6 +239,7 @@ List keys:
 * [airwin2rack](https://github.com/baconpaul/airwin2rack) - Airwindows plugins, Consolidated into a single Library, Rack Plugin and DAW Plugin
 * [autotalent](http://tombaran.info/autotalent.html) - pitch correction LADSPA plugin ([◼](https://packages.debian.org/sid/autotalent)) `▒`
 * [beatslash-lv2](https://github.com/blablack/beatslash-lv2) - A set of LV2 plugins to slash, repeat beats. `▒`
+* [BiteRotator](https://4bite.dev/tools/biterotator/) - Adaptive real-time phase rotation for voice and dialogue; symmetrizes asymmetric waveforms to reclaim peak headroom (VST3/standalone). `©`
 * [blop-lv2](https://drobilla.net/software/blop-lv2.html) - Bandlimited LADSPA oscillator plugins ported to LV2. ([◼](https://packages.debian.org/sid/blop-lv2)) `▒`
 * [blop](https://sourceforge.net/projects/blop/) - Bandlimited wavetable-based oscillator plugins for LADSPA hosts. ([◼](https://packages.debian.org/sid/blop)) `▒`
 * [centered](https://cozy-dsp.itch.io/centered) - this plugin automatically pans the input signal such that it's centered in the stereo field
