@@ -428,6 +428,7 @@ List keys:
 * [baudline](http://www.baudline.com/index.html) - Time-frequency browser designed for scientific visualization of the spectral domain - Fourier, correlation, transfer function, impulse response, and raster transforms 
 * [bitmeter](http://devel.tlrmx.org/audio/) - diagnosis tool for JACK audio software ([◼](https://packages.debian.org/sid/bitmeter))
 * [brp-pacu](http://sourceforge.net/projects/brp-pacu/) - audio analysis tool ([◼](https://packages.debian.org/sid/brp-pacu))
+* [ChordFlask](https://github.com/bkl2000/chordflask) - Local-first automatic chord recognition for MP3, MP4 and WebM files, with synchronized playback, chord editing and optional lyrics and stem separation.
 * [easyssp-lv2](https://github.com/DISTRHO/DISTRHO-Ports) - audio visualization plugin (spectrometer/goniometer) (LV2) `▒`
 * [easyssp-lv2](https://github.com/DISTRHO/DISTRHO-Ports) - audio visualization plugin (spectrometer/goniometer) (VST) `▒`
 * [ebumeter](http://kokkinizita.linuxaudio.org/linuxaudio/downloads/) - Loudness measurement according to EBU-R128 ([◼](https://packages.debian.org/sid/ebumeter))
