@@ -218,6 +218,7 @@ List keys:
 * [tap-plugins](http://tap-plugins.sourceforge.net/) - Tom's Audio Processing LADSPA plugins ([◼](https://packages.debian.org/sid/tap-plugins)) `▒`
 * [ToneTwistPlugs](https://github.com/brummer10/ToneTwistPlugs) - Multi-format audio effect plugins.
 * [vco-plugins](http://kokkinizita.linuxaudio.org/linuxaudio/index.html) - LADSPA plugin sporting anti-aliased oscillators ([◼](https://packages.debian.org/sid/vco-plugins)) `▒`
+* [Vocal Forge](https://hannes-software.com/vocal-forge/) - Native Linux offline 16-module vocal effects rack and VST3 plugin with Breath Gate, Pitch Tune, Split-Band De-Esser, Opto Comp, and Tube Pre. `©`
 * [x42-plugins](https://github.com/x42/x42-plugins) - Collection of LV2 plugins ([◼](https://packages.debian.org/sid/x42-plugins)) `▒`
 * [zam-plugins](http://www.zamaudio.com/) - Plugins for high quality audio processing ([◼](https://packages.debian.org/sid/zam-plugins)) `▒`
 * [ZL Audio Plugins](https://github.com/ZL-Audio) - ZL Audio makes audio plugins and audio processing tools
