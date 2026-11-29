@@ -16,7 +16,7 @@ jobs:
           ruby-version: "3.0"
           bundler-cache: false
       - run: gem install awesome_bot
-      - run: apt-get update && apt-get install -y shellcheck python3-venv
+      - run: sudo apt-get update && sudo apt-get install -y shellcheck python3-venv
       - run: make checks
 
   debianwiki:
