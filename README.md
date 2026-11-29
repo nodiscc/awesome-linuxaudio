@@ -2,10 +2,10 @@
 
 A list of software and resources for professional audio/video/live events production on the Linux platform
 
-[![](https://gitlab.com/nodiscc/awesome-linuxaudio/badges/master/pipeline.svg)](https://gitlab.com/nodiscc/awesome-linuxaudio/-/pipelines?page=1&scope=all&ref=master)
+[![](https://github.com/nodiscc/awesome-linuxaudio/actions/workflows/ci.yml/badge.svg)](https://github.com/nodiscc/awesome-linuxaudio/actions/workflows/ci.yml)
 
 
-See current [issues](https://gitlab.com/nodiscc/awesome-linuxaudio/issues) and [CONTRIBUTING](CONTRIBUTING.md).
+See current [issues](https://codeberg.org/nodiscc/awesome-linuxaudio/issues) and [CONTRIBUTING](CONTRIBUTING.md).
 
 This list is provided to help you build your own GNU/Linux based A/V production environment. This list focuses on sound, video, lighting and live applications. Software listed here is [Free Software](https://en.wikipedia.org/wiki/Free_software) unless noted otherwise.
 
@@ -892,7 +892,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## MIRRORS
 
-- https://gitlab.com/nodiscc/awesome-linuxaudio
+- https://codeberg.org/nodiscc/awesome-linuxaudio
 - https://github.com/nodiscc/awesome-linuxaudio
 - https://salsa.debian.org/nodiscc/awesome-linuxaudio
 

@@ -1,7 +1,7 @@
 ## CONTRIBUTING
 
-- Check existing [issue reports](https://gitlab.com/nodiscc/awesome-linuxaudio/issues), or report new ones.
-- To add new software, please [edit the README file](https://gitlab.com/nodiscc/awesome-linuxaudio/-/edit/master/README.md) (using the [Markdown](https://docs.gitlab.com/ee/user/markdown.html) syntax) and [send your patch as a Merge Request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html).
+- Check existing [issue reports](https://codeberg.org/nodiscc/awesome-linuxaudio/issues), or report new ones.
+- To add new software, please [edit the README file](https://codeberg.org/nodiscc/distrib-dl/_edit/master/README.md) (using the Markdown syntax) and [send your patch as a Pull Request](https://docs.codeberg.org/collaborating/pull-requests-and-git-flow/).
 - Please use the following syntax when adding new software to the list:
 
 ```

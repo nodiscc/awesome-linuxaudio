@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.0"
+          bundler-cache: false
+      - run: gem install awesome_bot
+      - run: apt-get update && apt-get install -y shellcheck python3-venv
+      - run: make checks
+
+  debianwiki:
+    runs-on: ubuntu-latest
+    container: debian:sid-slim
+    steps:
+      - uses: actions/checkout@v4
+      - run: sed -i 's/main/main contrib non-free/g' /etc/apt/sources.list.d/debian.sources
+      - run: apt-get update && apt-get install -y make
+      - run: make debianwiki
